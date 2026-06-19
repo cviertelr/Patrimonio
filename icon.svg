@@ -1,0 +1,69 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ícono financiero FA</title>
+  <desc id="desc">Logotipo minimalista para aplicación personal de finanzas y asesoría, con fondo negro, monograma dorado FA y acentos verde musgo.</desc>
+
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7D878"/>
+      <stop offset="45%" stop-color="#D8A93A"/>
+      <stop offset="100%" stop-color="#A87918"/>
+    </linearGradient>
+
+    <linearGradient id="moss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6F8A4F"/>
+      <stop offset="100%" stop-color="#2F4A2F"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Fondo app icon -->
+  <rect x="0" y="0" width="1024" height="1024" rx="112" fill="#030403"/>
+  <rect x="18" y="18" width="988" height="988" rx="96" fill="none" stroke="#12140F" stroke-width="2" opacity="0.85"/>
+
+  <!-- Monograma FA -->
+  <g filter="url(#softShadow)">
+    <!-- F dorada, construcción geométrica minimalista -->
+    <path fill="url(#gold)" d="M301 260
+      C329 260 350 259 374 259
+      L374 705
+      C374 722 371 739 364 754
+      C353 779 331 792 292 794
+      C322 777 331 753 331 715
+      L331 324
+      C331 291 323 272 301 260Z"/>
+
+    <path fill="url(#gold)" d="M356 260 H592 L613 337
+      C575 302 528 292 462 292
+      H374 V260Z"/>
+
+    <path fill="url(#gold)" d="M374 439 H517 L506 475 H374 Z"/>
+
+    <!-- A dorada estilizada -->
+    <path fill="url(#gold)" d="M615 324 L792 793 H715
+      C742 781 745 759 735 732
+      L617 421
+      L487 793 H447 L615 324Z"/>
+
+    <!-- Corte interior negro para dar limpieza al A -->
+    <path fill="#030403" d="M616 445 L683 648 H547 Z" opacity="0.98"/>
+
+    <!-- Swoosh verde musgo de crecimiento -->
+    <path fill="url(#moss)" d="M365 794
+      C449 738 504 663 545 545
+      C524 659 485 741 421 794 Z"/>
+
+    <!-- Barras financieras -->
+    <rect x="493" y="736" width="31" height="58" fill="url(#moss)"/>
+    <rect x="542" y="693" width="31" height="101" fill="url(#moss)"/>
+    <rect x="592" y="644" width="31" height="150" fill="url(#moss)"/>
+  </g>
+
+  <!-- Subrayado dorado + verde -->
+  <g>
+    <rect x="255" y="852" width="274" height="6" rx="3" fill="url(#gold)"/>
+    <rect x="529" y="852" width="240" height="6" rx="3" fill="url(#moss)"/>
+  </g>
+</svg>
